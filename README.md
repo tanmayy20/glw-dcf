@@ -2,7 +2,7 @@
 
 A five-year unlevered free cash flow DCF of **Corning Inc. (NYSE: GLW)**. It has bear, base and bull scenarios built around management's Springboard sales targets, a CAPM-based WACC, two terminal-value methods, a reverse DCF and sensitivity tables. This is a companion to my [GLW trading comps](https://github.com/tanmayy20/glw-trading-comps) project.
 
-![DCF scenarios](output/dcf_scenarios.png)
+![DCF scenarios](dcf_scenarios.png)
 
 ## Results (closing price $118.17, 1 Dec 2026; WACC 9.9%)
 
